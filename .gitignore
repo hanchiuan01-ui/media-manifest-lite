@@ -1,0 +1,6 @@
+*
+!.gitignore
+!tool.py
+!test_tool.py
+!LICENSE
+!README.md
